@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<!-- saved from url=(0075)file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#home -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fisayo Tech provides professional flyer design, logo design, website development and digital branding services.">
+  <title>Fisayo Tech | Creative Digital Solutions</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080d18;
+      color: lightblue;
+      line-height: 1.6;
+    }
+
+    :root {
+      --blue: #1677ff;
+      --light-blue: #55a5ff;
+      --white: #ffffff;
+      --muted: #aab6ca;
+      --panel: rgba(255,255,255,0.07);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input, textarea {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(5, 10, 20, 0.88);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    nav {
+      min-height: 75px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      color: white;
+    }
+
+    .logo span {
+      color: var(--blue);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #d8e3f5;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--light-blue);
+    }
+
+    .menu-btn {
+      display: none;
+      border: 0;
+      color: white;
+      background: transparent;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 80% 30%, rgba(22,119,255,.25), transparent 35%),
+        linear-gradient(120deg, #080d18, #101d35);
+    }
+
+    .hero-content {
+      max-width: 720px;
+      padding: 100px 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 15px;
+      border: 1px solid rgba(85,165,255,.4);
+      background: rgba(22,119,255,.12);
+      border-radius: 30px;
+      color: #83bdff;
+      font-size: 13px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(40px, 7vw, 70px);
+      line-height: 1.1;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: var(--light-blue);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 580px;
+      margin-bottom: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--blue);
+      color: white;
+      padding: 13px 24px;
+      border-radius: 8px;
+      border: 1px solid var(--blue);
+      cursor: pointer;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      background: #075acb;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: rgba(255,255,255,.3);
+      margin-left: 10px;
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-heading h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 span {
+      color: var(--light-blue);
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .about-content {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .services {
+      background: #0c1424;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,.1);
+      padding: 28px;
+      border-radius: 15px;
+      transition: .3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--blue);
+      background: rgba(22,119,255,.1);
+    }
+
+    .service-icon {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .service-card label {
+      display: flex;
+      gap: 9px;
+      align-items: center;
+      color: #b9d8ff;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    input[type="checkbox"] {
+      accent-color: var(--blue);
+      width: 17px;
+      height: 17px;
+    }
+
+    .selection-area {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .selection-area p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .why-card {
+      text-align: center;
+      padding: 25px;
+      border-radius: 12px;
+      background: var(--panel);
+    }
+
+    .why-card h3 {
+      margin: 12px 0;
+    }
+
+    .why-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact {
+      background: #0c1424;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-info p {
+      color: var(--muted);
+      margin: 18px 0;
+    }
+
+    .contact-info a {
+      color: #8dc1ff;
+    }
+
+    .contact-form {
+      background: var(--panel);
+      padding: 28px;
+      border-radius: 15px;
+      border: 1px solid rgba(255,255,255,.1);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 13px;
+      margin-bottom: 15px;
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 7px;
+      background: #101b2e;
+      color: white;
+      outline: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--blue);
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .contact-form .btn {
+      width: 100%;
+    }
+
+    footer {
+      padding: 25px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      background: #20c76a;
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 27px;
+      box-shadow: 0 5px 20px rgba(0,0,0,.3);
+      z-index: 99;
+    }
+
+    @media (max-width: 800px) {
+      .service-grid,
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: #0b1425;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .service-grid,
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .btn-outline {
+        margin: 12px 0 0;
+      }
+
+      .hero {
+        min-height: 550px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#home" class="logo">FISAYO<span>TECH.....</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+          ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#home">Home</a></li>
+          <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#about">About</a></li>
+          <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#services">Services</a></li>
+          <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#why-us">Why Us</a></li>
+          <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <span class="tag">CREATIVITY MEETS TECHNOLOGY</span>
+
+          <h1>We Bring Your <span>Digital Ideas</span> To Life.</h1>
+
+          <p>
+            Welcome to Fisayo Tech. We create beautiful designs,
+            professional websites and digital solutions that help
+            businesses stand out and grow.
+          </p>
+
+          <a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#services" class="btn">Explore Our Services</a>
+          <a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/index.html#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>About <span>Fisayo Tech</span></h2>
+          <p>Your creative partner in the digital world.</p>
+        </div>
+
+        <div class="about-content">
+          <p>
+            Fisayo Tech is a creative digital service brand focused on
+            helping individuals, entrepreneurs and businesses build a
+            strong online presence. From eye-catching flyers to
+            professional websites and brand identities, we turn ideas
+            into digital experiences.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Our <span>Services</span></h2>
+          <p>Select the services you need and send us your request.</p>
+        </div>
+
+        <div class="service-grid">
+
+          <div class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>Flyer &amp; Poster Design</h3>
+            <p>Attractive flyers, posters and promotional graphics for your business and events.</p>
+            <label><input type="checkbox" value="Flyer &amp; Poster Design" class="service-check"> Select service</label>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">💡</div>
+            <h3>Logo Design</h3>
+            <p>Unique and memorable logos that give your brand a professional identity.</p>
+            <label><input type="checkbox" value="Logo Design" class="service-check"> Select service</label>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Website Development</h3>
+            <p>Modern, responsive websites designed to showcase your business online.</p>
+            <label><input type="checkbox" value="Website Development" class="service-check"> Select service</label>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🚀</div>
+            <h3>Brand Identity</h3>
+            <p>Build a consistent and recognizable visual identity for your business.</p>
+            <label><input type="checkbox" value="Brand Identity" class="service-check"> Select service</label>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>Social Media Design</h3>
+            <p>Creative social media graphics to make your pages look professional.</p>
+            <label><input type="checkbox" value="Social Media Design" class="service-check"> Select service</label>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">⚡</div>
+            <h3>Other Digital Services</h3>
+            <p>Have another digital project? Tell us what you need and let's discuss it.</p>
+            <label><input type="checkbox" value="Other Digital Services" class="service-check"> Select service</label>
+          </div>
+
+        </div>
+
+        <div class="selection-area">
+          <p id="selectionCount">0 services selected</p>
+          <button class="btn" id="requestBtn">Request Selected Services</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Why Choose <span>Us?</span></h2>
+          <p>We are committed to helping your ideas succeed.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="service-icon">✨</div>
+            <h3>Creative Designs</h3>
+            <p>We focus on attractive and original designs that make your brand stand out.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="service-icon">⚡</div>
+            <h3>Reliable Service</h3>
+            <p>We value your time and work to deliver quality results.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="service-icon">🤝</div>
+            <h3>Customer Focus</h3>
+            <p>Your ideas and satisfaction are important throughout every project.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Let's Work <span>Together</span></h2>
+          <p>Tell us about your project. We would love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2>Get In Touch</h2>
+
+            <p>📍 Location: Phase 2, Ikeja, Lagos, Nigeria</p>
+
+            <p>📞 Phone:
+              <a href="tel:+2349113448082">09113448082</a>
+            </p>
+
+            <p>✉ Email:
+              <a href="mailto:ajibadefisayo2011@gmail.com">
+                ajibadefisayo2011@gmail.com
+              </a>
+            </p>
+
+            <p>💬 WhatsApp:
+              <a href="https://wa.me/2349113448082" target="_blank" rel="noopener">
+                Chat with us
+              </a>
+            </p>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <input type="text" id="name" placeholder="Your full name" required="">
+
+            <input type="email" id="email" placeholder="Your email address" required="">
+
+            <input type="tel" id="phone" placeholder="Your phone number">
+
+            <textarea id="message" placeholder="Tell us about your project..." required=""></textarea>
+
+            <button type="submit" class="btn">Send Message on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year">2026</span> Fisayo Tech. All Rights Reserved.</p>
+      <p>Designed with creativity and technology.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/2349113448082" target="_blank" rel="noopener" aria-label="Chat with Fisayo Tech on WhatsApp">✆</a>
+
+  <script>
+    // Mobile navigation
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+      });
+    });
+
+    // Current year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // Service selection
+    const serviceChecks = document.querySelectorAll(".service-check");
+    const selectionCount = document.getElementById("selectionCount");
+
+    function getSelectedServices() {
+      return Array.from(serviceChecks)
+        .filter(check => check.checked)
+        .map(check => check.value);
+    }
+
+    function updateSelection() {
+      const count = getSelectedServices().length;
+      selectionCount.textContent =
+        count + (count === 1 ? " service selected" : " services selected");
+    }
+
+    serviceChecks.forEach(check => {
+      check.addEventListener("change", updateSelection);
+    });
+
+    // Send selected services to WhatsApp
+    document.getElementById("requestBtn").addEventListener("click", () => {
+      const selected = getSelectedServices();
+
+      if (selected.length === 0) {
+        alert("Please select at least one service.");
+        return;
+      }
+
+      const message =
+        "Hello Fisayo Tech! I am interested in these services:\n\n" +
+        selected.map(service => "• " + service).join("\n") +
+        "\n\nPlease provide more information. Thank you!";
+
+      const whatsappURL =
+        "https://wa.me/2349113448082?text=" +
+        encodeURIComponent(message);
+
+      window.open(whatsappURL, "_blank");
+    });
+
+    // Contact form to WhatsApp
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      const whatsappMessage =
+        "Hello Fisayo Tech!\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Phone: " + (phone || "Not provided") + "\n\n" +
+        "Project Details:\n" + message;
+
+      const whatsappURL =
+        "https://wa.me/2349113448082?text=" +
+        encodeURIComponent(whatsappMessage);
+
+      window.open(whatsappURL, "_blank");
+    });
+  </script>
+
+
+
+</body></html>

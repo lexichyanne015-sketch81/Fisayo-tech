@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<!-- saved from url=(0073)file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#home -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Prime Energy &amp; Gas | 24/7 Energy Supply</title>
+
+  <meta name="description" content="Your trusted energy supply partner for petrol, diesel, kerosene, cooking gas and more. Available 24/7 in Lagos, Nigeria.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #101510;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    :root {
+      --green: #a6e22e;
+      --dark: #101510;
+      --gold: #ffbd38;
+      --gray: #b9c1b9;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    header {
+      background: rgba(10, 18, 12, .96);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #263326;
+    }
+
+    nav {
+      min-height: 75px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .logo span {
+      color: var(--green);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #e0e7df;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(5,12,7,.96), rgba(5,12,7,.68)),
+        url("https://images.unsplash.com/photo-1545262810-77515befe149?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+    }
+
+    .hero-content {
+      max-width: 720px;
+      padding: 100px 0;
+    }
+
+    .hero-tag {
+      color: var(--green);
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 13px;
+    }
+
+    h1 {
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1.12;
+      margin: 20px 0;
+    }
+
+    h1 span {
+      color: var(--green);
+    }
+
+    .hero p {
+      color: #d1d9d1;
+      font-size: 17px;
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      background: var(--green);
+      color: #111;
+      font-weight: bold;
+      border-radius: 6px;
+      transition: .3s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #c2f65d;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: white;
+      border: 1px solid white;
+      margin-left: 10px;
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .heading h2 {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    .heading h2 span {
+      color: var(--green);
+    }
+
+    .heading p {
+      color: var(--gray);
+    }
+
+    .about {
+      background: #172018;
+    }
+
+    .about-content {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      color: var(--gray);
+      font-size: 17px;
+    }
+
+    .services {
+      background: #101510;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: #1a251b;
+      padding: 28px;
+      border: 1px solid #304030;
+      border-radius: 12px;
+      transition: .3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--green);
+    }
+
+    .service-icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .service-card h3 {
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--gray);
+      font-size: 14px;
+    }
+
+    .availability {
+      background: #a6e22e;
+      color: #101510;
+      text-align: center;
+    }
+
+    .availability h2 {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+
+    .availability p {
+      font-size: 17px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .feature {
+      text-align: center;
+      padding: 25px;
+      background: #1a251b;
+      border-radius: 10px;
+    }
+
+    .feature h3 {
+      color: var(--green);
+      margin: 12px 0;
+    }
+
+    .feature p {
+      color: var(--gray);
+      font-size: 14px;
+    }
+
+    .contact {
+      background: #172018;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+    }
+
+    .contact-info p {
+      color: var(--gray);
+      margin: 20px 0;
+    }
+
+    .contact-info a {
+      color: var(--green);
+    }
+
+    .contact-form {
+      background: #101510;
+      border: 1px solid #304030;
+      padding: 28px;
+      border-radius: 12px;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form select {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 15px;
+      background: #1a251b;
+      color: white;
+      border: 1px solid #405040;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    .contact-form select option {
+      background: #1a251b;
+    }
+
+    .contact-form textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .contact-form .btn {
+      width: 100%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #080d09;
+      color: var(--gray);
+      font-size: 13px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #20c76a;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      color: white;
+      z-index: 99;
+      box-shadow: 0 5px 20px #0008;
+    }
+
+    @media(max-width: 800px) {
+      .service-grid,
+      .features {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media(max-width: 600px) {
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #101a11;
+        padding: 25px;
+        flex-direction: column;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .service-grid,
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .btn-outline {
+        margin: 12px 0 0;
+      }
+
+      .hero {
+        min-height: 550px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#home" class="logo">PRIME <span>ENERGY &amp; GAS</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#home">Home</a></li>
+        <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#about">About Us</a></li>
+        <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#services">Our Products</a></li>
+        <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#why">Why Choose Us</a></li>
+        <li><a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="hero-tag">YOUR TRUSTED ENERGY PARTNER</div>
+
+        <h1>Powering Your World With <span>Reliable Energy.</span></h1>
+
+        <p>
+          From petrol and diesel to kerosene and cooking gas,
+          we are committed to providing energy solutions for homes,
+          businesses and industries. We are available 24 hours a day,
+          7 days a week.
+        </p>
+
+        <a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#services" class="btn">Explore Our Products</a>
+        <a href="file:///C:/Users/GREAT%20PROSPECT%20SCHS/Documents/,,,/goat/fox.html#contact" class="btn btn-outline">Contact Us</a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="heading">
+        <h2>About <span>Our Company</span></h2>
+        <p>Energy solutions you can count on.</p>
+      </div>
+
+      <div class="about-content">
+        <p>
+          Prime Energy &amp; Gas is an energy supply brand focused on
+          serving individuals, households, businesses and industrial
+          customers. We offer a range of petroleum products and gas
+          solutions, with customer satisfaction, dependable service
+          and safety at the heart of our operations.
+        </p>
+        <br>
+        <p>
+          Whether you need fuel for your business, kerosene for your
+          household or cooking gas, we are ready to hear from you.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="heading">
+        <h2>Our <span>Products &amp; Services</span></h2>
+        <p>Energy products and solutions for different needs.</p>
+      </div>
+
+      <div class="service-grid">
+
+        <div class="service-card">
+          <div class="service-icon">⛽</div>
+          <h3>Petrol (PMS)</h3>
+          <p>Petrol supply for vehicles, generators and other approved uses.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚛</div>
+          <h3>Diesel (AGO)</h3>
+          <p>Diesel supply enquiries for businesses, equipment and industrial operations.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔥</div>
+          <h3>Kerosene (DPK)</h3>
+          <p>Kerosene supply for household and commercial requirements.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">♨️</div>
+          <h3>Cooking Gas (LPG)</h3>
+          <p>Cooking gas supply enquiries for homes, restaurants and businesses.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🛢️</div>
+          <h3>Lubricants</h3>
+          <p>Lubricant products for vehicle and equipment maintenance.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🏭</div>
+          <h3>Bulk Supply</h3>
+          <p>Enquire about larger-volume energy supply for business and industrial needs.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="availability">
+    <div class="container">
+      <h2>WE ARE AVAILABLE 24/7!</h2>
+      <p>
+        Day or night, our team is ready to receive your enquiries.
+        Contact us whenever you need energy supply information.
+      </p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <div class="heading">
+        <h2>Why Choose <span>Us?</span></h2>
+        <p>Committed to service, safety and customer satisfaction.</p>
+      </div>
+
+      <div class="features">
+        <div class="feature">
+          <div class="service-icon">🕒</div>
+          <h3>24/7 Availability</h3>
+          <p>Contact us at any time for enquiries and assistance.</p>
+        </div>
+
+        <div class="feature">
+          <div class="service-icon">🤝</div>
+          <h3>Customer Focus</h3>
+          <p>We listen to your needs and work to provide suitable solutions.</p>
+        </div>
+
+        <div class="feature">
+          <div class="service-icon">🛡️</div>
+          <h3>Safety First</h3>
+          <p>We value responsible handling and safety in energy supply.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="heading">
+        <h2>Contact <span>Us Today</span></h2>
+        <p>Let's help you with your energy supply enquiries.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <h2>Get In Touch</h2>
+
+          <p>📞 Phone: <a href="tel:+2348052380049">08052380049</a></p>
+
+          <p>💬 WhatsApp:
+            <a href="https://wa.me/2348052380049" target="_blank" rel="noopener">
+              Chat with us
+            </a>
+          </p>
+
+          <p>📍 Location: Lagos, Nigeria</p>
+
+          <p>🕒 Business Hours: 24 Hours / 7 Days a Week</p>
+
+          <p>
+            Have a question about petrol, diesel, kerosene, gas or
+            bulk supply? Send us a message today.
+          </p>
+
+          <a class="btn" href="https://wa.me/2348052380049" target="_blank" rel="noopener">
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+          <input type="text" id="customerName" placeholder="Your full name" required="">
+
+          <input type="tel" id="customerPhone" placeholder="Your phone number" required="">
+
+          <select id="product" required="">
+            <option value="">Select a product</option>
+            <option>Petrol (PMS)</option>
+            <option>Diesel (AGO)</option>
+            <option>Kerosene (DPK)</option>
+            <option>Cooking Gas (LPG)</option>
+            <option>Lubricants</option>
+            <option>Bulk Supply</option>
+            <option>Other Enquiry</option>
+          </select>
+
+          <textarea id="customerMessage" placeholder="Tell us what you need..." required=""></textarea>
+
+          <button type="submit" class="btn">
+            Send Enquiry on WhatsApp
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="year">2026</span> Prime Energy &amp; Gas. All Rights Reserved.</p>
+  <p>Powering Homes, Businesses and Industries.</p>
+</footer>
+
+<a href="https://wa.me/2348052380049" class="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">✆</a>
+
+<script>
+  // Mobile navigation
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  menuBtn.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
+  });
+
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", function() {
+      navLinks.classList.remove("active");
+    });
+  });
+
+  // Automatic copyright year
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+  // WhatsApp contact form
+  document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("customerName").value.trim();
+    const phone = document.getElementById("customerPhone").value.trim();
+    const product = document.getElementById("product").value;
+    const message = document.getElementById("customerMessage").value.trim();
+
+    const whatsappMessage =
+      "Hello Prime Energy & Gas!\n\n" +
+      "Name: " + name + "\n" +
+      "Phone: " + phone + "\n" +
+      "Product: " + product + "\n" +
+      "Enquiry: " + message;
+
+    const whatsappURL =
+      "https://wa.me/2348052380049?text=" +
+      encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank");
+  });
+</script>
+
+
+
+</body></html>
